@@ -972,7 +972,7 @@
             transform: rotate(45deg);
         }
 
-        .mobile-farm-image {
+        .mobile-location-image {
             display: none;
             padding: 0 7vw;
         }
@@ -1020,8 +1020,9 @@
             position: absolute;
             inset: 0;
             z-index: 0;
-            /* Own sunrise photo, until there is a picture of the Glastonbury venue */
-            background-image: url('sunrise-walk.jpg');
+            /* Glastonbury Tor by Niklas Weiss, free under the Unsplash License:
+               https://unsplash.com/photos/green-leafed-trees-at-daytime-W2tisCgfu8A */
+            background-image: url('https://images.unsplash.com/photo-1568216522269-4eefad048428?w=2400&q=80');
             background-color: #1a1a1a; /* Fallback color if image is missing */
             background-size: cover;
             background-position: center;
@@ -1033,6 +1034,9 @@
         @media (min-width: 900px) {
             .location-bg {
                 background-attachment: fixed;
+                /* Oversized and held left, so the Tor sits clear of the text panel */
+                background-size: max(140vw, 210vh) auto;
+                background-position: 0 35%;
             }
         }
 
@@ -1299,9 +1303,9 @@
                 padding: 30px 20px;
             }
 
-            .mobile-farm-image {
+            .mobile-location-image {
                 display: block;
-                margin-bottom: 20px;
+                margin: 28px 0 20px;
             }
 
             .room-pricing-table th,
@@ -1709,6 +1713,10 @@
             </div>
         </div>
     </section>
+
+    <div class="mobile-location-image">
+        <img src="https://images.unsplash.com/photo-1568216522269-4eefad048428?w=900&amp;q=80" alt="Glastonbury Tor above the fields of the Somerset Levels" loading="lazy" style="width: 100%; border-radius: 20px;">
+    </div>
 
     <section class="section-shell" id="approach">
         <p class="eyebrow">How We Work</p>
