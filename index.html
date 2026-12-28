@@ -972,7 +972,7 @@
             transform: rotate(45deg);
         }
 
-        .mobile-farm-image {
+        .mobile-location-image {
             display: none;
             padding: 0 7vw;
         }
@@ -1020,11 +1020,9 @@
             position: absolute;
             inset: 0;
             z-index: 0;
-            /* Representative image for North End Farm (Thatched Farmhouse) */
-            /* Ensure 'northendfarm.jpg' is saved in your project folder */
-            /* Placeholder: https://images.unsplash.com/photo-1464146072230-91cabc968266?w=1600&q=80 */
-            background-image: url('https://images.unsplash.com/photo-1464146072230-91cabc968266?w=1600&q=80');
-            background-image: url('northendfarm.jpeg');
+            /* Glastonbury Tor by Niklas Weiss, free under the Unsplash License:
+               https://unsplash.com/photos/green-leafed-trees-at-daytime-W2tisCgfu8A */
+            background-image: url('https://images.unsplash.com/photo-1568216522269-4eefad048428?w=2400&q=80');
             background-color: #1a1a1a; /* Fallback color if image is missing */
             background-size: cover;
             background-position: center;
@@ -1036,6 +1034,9 @@
         @media (min-width: 900px) {
             .location-bg {
                 background-attachment: fixed;
+                /* Oversized and held left, so the Tor sits clear of the text panel */
+                background-size: max(140vw, 210vh) auto;
+                background-position: 0 35%;
             }
         }
 
@@ -1302,9 +1303,9 @@
                 padding: 30px 20px;
             }
 
-            .mobile-farm-image {
+            .mobile-location-image {
                 display: block;
-                margin-bottom: 20px;
+                margin: 28px 0 20px;
             }
 
             .room-pricing-table th,
@@ -1529,7 +1530,7 @@
                 </div>
                 <div class="meta-card">
                     <span class="label">Location</span>
-                    <span class="value">North End Farm, Dorset</span>
+                    <span class="value">Glastonbury</span>
                 </div>
                 <div class="meta-card early-bird-meta">
                     <span class="label">Early Bird — Save £140</span>
@@ -1544,7 +1545,7 @@
     <section class="section-shell elements" id="module-two">
         <p class="eyebrow module-badge">Module Two</p>
         <h2 class="section-title">A Deep Work with the Mind</h2>
-        <p class="module-status">10-16 May 2027 &middot; North End Farm, Dorset</p>
+        <p class="module-status">10-16 May 2027 &middot; Glastonbury</p>
         <p class="lede" style="max-width: 800px;">Most of us have been told, one way or another, that the mind is the problem. Quiet it. Get past it. Rise above it.</p>
         <div style="max-width: 800px; margin-top: 24px;">
             <p>That works for a while. It also leaves you at odds with the part of you that runs your entire day, your life eventually.</p>
@@ -1694,37 +1695,26 @@
         <div class="location-bg"></div>
         <div class="section-shell location-content-wrapper">
             <div class="location-text reveal">
-                <p class="eyebrow">Between Glastonbury and the Jurassic Coast</p>
-                <h2 class="section-title">North End Farm, Dorset</h2>
-                <p class="lede">Location matters. When you're liberating the elements within yourself, the land you're on becomes part of the work.</p>
-                <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.1);">
-                    <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin-bottom:8px; color:var(--ink);">North End Farm</h3>
-                    <p>A thatched farmhouse dating to before 1600, with parts rebuilt after a fire in 1640. Lovingly restored and maintained - charm and character combined with modern amenities. Stone walls, Tudor fireplace, old bread oven.</p>
-                    <p style="margin-top: 12px;">Set in secluded Dorset countryside with beautiful outdoor space for walking and sitting.</p>
-                </div>
+                <p class="eyebrow">The Heart Chakra of the Earth</p>
+                <h2 class="section-title">Glastonbury</h2>
+                <p class="lede">Location matters. In Glastonbury we are working from the Heart Chakra of the Earth, and the land you're on becomes part of the work.</p>
+                <p style="margin-top: 16px;">Modules Two and Three both take place in Glastonbury. The venue is still to be announced.</p>
                 <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.1);">
                     <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin-bottom:8px; color:var(--ink);">The Landscape</h3>
                     <p>You're in ancient sacred territory. Within an hour: Stanton Drew Stone Circles (3000-2000 BCE), third largest in England. Priddy Circles on the Mendips, four Bronze Age henges at the highest point of the plateau. Burial mounds, standing stones, hillforts throughout. This land has been recognized as sacred for five thousand years.</p>
-                    <p style="margin-top: 12px;">Two miles away, the Jurassic Coast - England's only natural UNESCO World Heritage Site. 185 million years of Earth's history visible in the cliffs. Walk here and you're literally walking through deep time. Red sandstone, chalk downs, clay beds full of fossils. You can watch water and wind actively reshaping ancient rock.</p>
-                    <p style="margin-top: 12px;">Forty-five minutes: Glastonbury. Earth's heart chakra. The Tor rising from flat Somerset Levels. Chalice Well with its red spring. The Michael and Mary ley lines intersecting. Abbey ruins where tradition says the first Christian church in Europe was built. People have been drawn here for millennia because something about this landscape opens the heart.</p>
+                    <p style="margin-top: 12px;">In Glastonbury itself: the Tor rising from flat Somerset Levels. Chalice Well with its red spring. The Michael and Mary ley lines intersecting. Abbey ruins where tradition says the first Christian church in Europe was built. People have been drawn here for millennia because something about this landscape opens the heart.</p>
                 </div>
                 <div style="margin-top: 24px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,0.1);">
-                    <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin-bottom:8px; color:var(--ink);">Elements Alive in the Land</h3>
-                    <p>Insights come. From sitting by a stone circle at dusk. Walking the coastal path in mist. Standing in a field, allowing yourself to simply be present.</p>
+                    <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.6rem; margin-bottom:8px; color:var(--ink);">Being with the Land</h3>
+                    <p>Insights come. From sitting by a stone circle at dusk. Standing in a field, allowing yourself to simply be present.</p>
                     <p style="margin-top: 12px;">We'll take time for this. Space for solo walking, sitting outside, learning how to be with the land in your own way to receive what is needed for you in that moment. Group practices outdoors when weather permits. The landscape becomes part of our circle, part of what teaches and holds us.</p>
-                    <p style="margin-top: 12px;">When you're working to discover how the elements move uniquely through you, being in a place where their power has been honored for millennia matters. The land holds what you're ready to find.</p>
                 </div>
-                <div class="land-photos">
-                    <figure><img src="dorset-hills-sheep.jpg" alt="Rolling Dorset hills above the farm" loading="lazy"></figure>
-                    <figure><img src="green-holloway.jpg" alt="A sunken green path running between hedges" loading="lazy"></figure>
-                </div>
-                <a href="https://www.northendfarmdorset.co.uk/" target="_blank" class="btn btn-outline magnetic" style="margin-top:30px;">Explore the Venue</a>
             </div>
         </div>
     </section>
 
-    <div class="mobile-farm-image">
-        <img src="northendfarm.jpeg" alt="North End Farm, Dorset" style="width: 100%; border-radius: 20px;">
+    <div class="mobile-location-image">
+        <img src="https://images.unsplash.com/photo-1568216522269-4eefad048428?w=900&amp;q=80" alt="Glastonbury Tor above the fields of the Somerset Levels" loading="lazy" style="width: 100%; border-radius: 20px;">
     </div>
 
     <section class="section-shell" id="approach">
@@ -1778,7 +1768,7 @@
             <article class="pillar-card reveal">
                 <span class="card-number">The Structure</span>
                 <h3>A Full Immersion</h3>
-                <p>Each module follows the same structure: immersive practice, study, and self-inquiry in the sanctuary of North End Farm. The days are full but spacious, balancing intensive practice with rest, group work with solitary reflection, receiving with integrating.</p>
+                <p>Each module follows the same structure: immersive practice, study, and self-inquiry in Glastonbury. The days are full but spacious, balancing intensive practice with rest, group work with solitary reflection, receiving with integrating.</p>
                 <p style="margin-top: 12px;">Between modules, the work continues. You continue to integrate what you've discovered. Test it in your actual life. Notice what shifts. Then you come back and go further.</p>
                 <p style="margin-top: 12px;">This is how real depth builds.</p>
             </article>
@@ -1852,7 +1842,7 @@
     <section class="section-shell pricing" id="pricing">
         <p class="eyebrow">Booking &amp; Logistics</p>
         <h2 class="section-title">What your investment covers</h2>
-        <p class="lede" style="max-width: 800px; margin-bottom: 20px;">This includes training fees, accommodation at North End Farm, all organic meals prepared by our cook, and all course materials. Transport to all sacred sites visited. 2 mentoring sessions post training.</p>
+        <p class="lede" style="max-width: 800px; margin-bottom: 20px;">This includes training fees, accommodation, all organic meals prepared by our cook, and all course materials. Transport to all sacred sites visited. 2 mentoring sessions post training.</p>
         <div class="early-bird-banner" style="max-width: 800px; margin-bottom: 40px; margin-top: 20px;">
             <span class="early-bird-text">Save £140 — Early Bird Offer</span>
             <span class="early-bird-details">Payment plans available · Book before 31 March 2027</span>
@@ -1862,7 +1852,7 @@
                 <h3>What's Included</h3>
                 <ul>
                     <li>Immersive study and practice for each module</li>
-                    <li>Accommodation in historic North End Farmhouse</li>
+                    <li>Accommodation in Glastonbury</li>
                     <li>All organic meals prepared by our cook</li>
                     <li>Transportation to local sacred sites</li>
                     <li>Ongoing support and guidance throughout the training</li>
@@ -1875,7 +1865,7 @@
                 <ul>
                     <li>Lunches during excursions to sacred sites</li>
                     <li>Universal Rays Healing sessions</li>
-                    <li>Travel to Bristol (by air or train)</li>
+                    <li>Travel to Glastonbury</li>
                     <li>Travel insurance</li>
                     <li>Personal expenses</li>
                 </ul>
@@ -1914,6 +1904,7 @@
                     </tbody>
                 </table>
                 <p class="pricing-note">Early bird price applies when a £500 deposit is received before 31 March 2027.</p>
+                <p class="pricing-note">The venue in Glastonbury is still to be announced. Rooms and prices will be confirmed once it is.</p>
                 <p class="pricing-note">Payment plan available: £500 deposit · £500 one month later · balance due the week before start.</p>
                 <div class="register-buttons">
                     <a href="https://calendly.com/harnal-kundaliniawakening/living-path-kundalini-training-early-bird-ful-clone" target="_blank" class="btn btn-primary magnetic">Register — Full Payment</a>
@@ -1961,7 +1952,7 @@
             </div>
             <div class="faq-item">
                 <div class="faq-question" onclick="toggleFaq(this)">Can I arrive early or stay late?<span>+</span></div>
-                <div class="faq-answer">The farmhouse may be available for an extra night before or after the training week. Please inquire about availability when registering.</div>
+                <div class="faq-answer">This will depend on the venue, which is still to be announced. Please inquire about availability when registering.</div>
             </div>
             <div class="faq-item">
                 <div class="faq-question" onclick="toggleFaq(this)">What is your cancellation policy?<span>+</span></div>
